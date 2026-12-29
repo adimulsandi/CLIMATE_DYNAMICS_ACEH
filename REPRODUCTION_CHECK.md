@@ -18,3 +18,18 @@ Original analysis functions and numerical settings were retained for the reprodu
 ## Release limitation
 
 This is a candidate for author review, not an archival final release or a declaration that permission for redistribution has been granted. The actual final release should repeat the full workflow, including STL, and be checked against the version of the manuscript ultimately submitted. Do not commit the authorized workbook, derived data, generated outputs, confidential review materials, or author-specific internal documents.
+
+## Full reproduction test - 2026-12-30
+
+The complete publication pipeline was successfully executed
+on Windows using Python 3.12 and statsmodels 0.15.0.
+
+- All input-integrity checks passed.
+- The full workflow, including STL decomposition, completed.
+- All 14 CSV tables and three PNG/PDF figure pairs were generated.
+- The reported key numerical results matched the previous analysis
+  at the reported precision.
+- The Git working tree remained clean after execution.
+- Final visual inspection and manuscript alignment remain pending.
+- Restricted research data and generated outputs were not committed.
+
