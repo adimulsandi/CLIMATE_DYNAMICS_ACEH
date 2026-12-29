@@ -54,7 +54,7 @@ On successful full execution:
 - `OUTPUT/PUBLICATION/Figures/Fig1.png`, `Fig2.png`, `FigS1.png` and corresponding vector PDFs (600 dpi raster copies).
 - Additional local predictions, diagnostic tables, bootstrap results and audit logs in `OUTPUT/TABLES` and `OUTPUT/LOGS`.
 
-The public repository is intended to contain only source code and documentation, not the generated data tables or figures. Reported figure/table numbering refers to the current revision candidate; it should be reconciled with any further revision at publication. The code release and licence require author approval; no distribution licence for the data is granted.
+The public repository is intended to contain only source code and documentation, not the generated data tables or figures. Reported figure/table numbering refers to the current revision candidate; it should be reconciled with any further revision at publication. The source code is released under the MIT License. No distribution licence for the research data is granted.
 
 ## Analytical scope
 
