@@ -2,7 +2,16 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Climate Dynamics and Seasonal Rainfall in Aceh Besar"
 type: software
+version: "0.1.1"
+license: MIT
 authors:
   - family-names: Mulsandi
     given-names: Adi
 repository-code: "https://github.com/adimulsandi/CLIMATE_DYNAMICS_ACEH"
+keywords:
+  - climate dynamics
+  - rainfall variability
+  - seasonal predictability
+  - temporal aggregation
+  - Aceh Besar
+  - Indonesia
