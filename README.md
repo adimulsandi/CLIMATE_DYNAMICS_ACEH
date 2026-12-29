@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25772778.svg)](https://doi.org/10.5281/zenodo.25772778)
+
 # Climate dynamics and seasonal rainfall in Aceh Besar
 
 Reproducibility code for *Seasonal climate associations and the limits of antecedent rainfall prediction in Aceh Besar, Indonesia* (manuscript under revision for Climate Dynamics).
